@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Intent_Minaev_Kochurova</string>
+    <string name="call">Позвонить</string>
+    <string name="email">Написать email</string>
+    <string name="Maps">Показать офис на карте</string>
+    <string name="Contacts">Поделиться контактом</string>
+
+</resources>
